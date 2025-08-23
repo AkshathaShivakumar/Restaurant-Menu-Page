@@ -1,0 +1,95 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fdfbf7; /* light café cream background */
+  color: #3b2f2f; /* dark coffee brown for text */
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #f5e6cc; /* warm beige */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+header h1 {
+  font-style: italic;
+  font-size: 42px;
+  color: #3b2f2f;
+}
+header nav ul {
+  display: flex;
+  gap: 34px;
+  list-style: none;
+}
+header nav ul li {
+  cursor: pointer;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+header nav ul li:hover {
+  color: #8b4513; /* darker brown on hover */
+}
+
+/* Responsive Header */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+  header nav ul {
+    padding: 0;
+    gap: 20px;
+  }
+}
+
+/* Section Styling */
+section {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 30px 20px;
+  background-color: #fffaf0; /* soft cream */
+  box-shadow: 0 0 10px rgba(44, 120, 108, 0.1);
+  border-radius: 8px;
+}
+section:nth-of-type(even) {
+  background-color: #f9f3e9; /* alternating subtle cream */
+}
+
+section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #5a3e2b; /* darker brown heading */
+}
+section h3 {
+  font-size: 18px;
+  margin: 15px 0 10px;
+  font-style: italic;
+  color: #6b4226;
+}
+
+/* Menu Items */
+.starter ul, .main_course ul, .desserts ul, .beverages ul {
+  list-style: none;
+}
+.starter ul li,
+.main_course ul li,
+.desserts ul li,
+.beverages ul li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px dotted #ccc;
+  padding: 10px 0;
+}
+
+/* Price Styling */
+.price {
+  font-weight: bold;
+  color: #e49b3c; /* elegant green for prices */
+}
